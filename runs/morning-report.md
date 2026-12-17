@@ -1,11 +1,11 @@
 # 🌙 Night Crew — morning report
 
-Run `run-2026-12-17` started 2026-12-17T01:07:21.104Z; 3 patrol cycle(s) over ~0.02h unattended.
+Run `run-2026-12-17` started 2026-12-17T01:07:21.104Z; 4 patrol cycle(s) over ~0.07h unattended.
 
 ## Fixed / attempted
 
 - Tirion: no safe fixes
-- docs/STATUS.md: already current
+- docs/STATUS.md: regenerated (docs drift repaired)
 
 ## Skipped (by policy)
 

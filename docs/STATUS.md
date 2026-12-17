@@ -6,7 +6,7 @@ SonarQube Cloud project `TPGoFighting_night-crew`: quality gate **NONE**, 0 open
 
 | Repo | Last push | Open issues | Open PRs |
 |---|---|---|---|
-| TPGoFighting/night-crew | 2026-12-17T01:00:04Z | 0 | 0 |
+| TPGoFighting/night-crew | 2026-12-17T01:10:30Z | 0 | 0 |
 | TPGoFighting/context-triage | 2026-12-16T01:29:19Z | 0 | 0 |
 
 Triage: 0 safe fix(es), 0 need a human, 0 watch.
