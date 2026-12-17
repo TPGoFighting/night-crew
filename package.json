@@ -1,0 +1,22 @@
+{
+  "name": "night-crew",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Night Crew — Omega agents patrol repos overnight, Tirion fixes, SonarQube quality gate decides",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node src/main.mjs",
+    "demo": "node src/main.mjs --once --interval-ms 2000",
+    "pull-the-plug": "node scripts/pull-the-plug.mjs",
+    "report": "node src/report.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.4.2",
+    "@future-agi/omega-memory": "^1.4.2",
+    "@future-agi/omega-sdk": "^1.4.2"
+  }
+}

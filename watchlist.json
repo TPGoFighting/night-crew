@@ -1,0 +1,6 @@
+{
+  "repos": ["TPGoFighting/night-crew", "TPGoFighting/context-triage"],
+  "ownRepo": "TPGoFighting/night-crew",
+  "sonarProjectKey": "TPGoFighting_night-crew",
+  "sonarOrganization": "tpgofighting"
+}
