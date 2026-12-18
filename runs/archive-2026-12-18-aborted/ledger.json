@@ -1,0 +1,33 @@
+{
+  "runId": "run-2026-12-18",
+  "startedAt": "2026-12-18T12:32:21.487Z",
+  "nextCycle": 2,
+  "inFlightCycle": null,
+  "completedCycles": [
+    "cycle-0001"
+  ],
+  "tirionAttempts": [],
+  "cycles": [
+    {
+      "cycleId": "cycle-0001",
+      "finishedAt": "2026-12-18T12:32:26.197Z",
+      "status": "succeeded",
+      "summary": "repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).",
+      "triage": {
+        "safe": [],
+        "needsHuman": [],
+        "watch": []
+      },
+      "fix": {
+        "attempted": false,
+        "reason": "no safe fixes"
+      },
+      "statusDoc": {
+        "file": "docs/STATUS.md",
+        "changed": true
+      },
+      "gate": "NONE",
+      "report": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE."
+    }
+  ]
+}

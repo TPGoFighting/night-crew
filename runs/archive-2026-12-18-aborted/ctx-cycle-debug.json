@@ -1,0 +1,35 @@
+{
+  "repos": [
+    {
+      "repo": "TPGoFighting/night-crew",
+      "ok": true,
+      "pushedAt": "2026-12-17T01:00:04Z",
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "defaultBranch": "main",
+      "archived": false
+    },
+    {
+      "repo": "TPGoFighting/context-triage",
+      "ok": true,
+      "pushedAt": "2026-12-16T01:29:19Z",
+      "openIssues": 0,
+      "openPullRequests": 0,
+      "defaultBranch": "main",
+      "archived": false
+    }
+  ],
+  "sonar": {
+    "ok": true,
+    "projectKey": "TPGoFighting_night-crew",
+    "gate": "NONE",
+    "conditions": [],
+    "issueTotal": 0,
+    "issues": []
+  },
+  "triageResult": {
+    "safe": [],
+    "needsHuman": [],
+    "watch": []
+  }
+}
