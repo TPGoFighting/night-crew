@@ -1,0 +1,63 @@
+2026-12-17T01:07:21.104Z night-crew start pid=4289 run=run-2026-12-17 intervalMs=600000 durationMs=forever repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-17T01:07:21.106Z cycle cycle-0001 start
+2026-12-17T01:07:21.129Z checkpoint cycle-0001 superstep=0 completed=[input] next=[scout]
+2026-12-17T01:07:24.614Z scout cycle-0001 repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).
+2026-12-17T01:07:24.617Z checkpoint cycle-0001 superstep=1 completed=[input,scout] next=[triage]
+2026-12-17T01:07:24.674Z checkpoint cycle-0001 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-17T01:07:24.676Z fix cycle-0001 tirion=no safe fixes statusDoc=updated
+2026-12-17T01:07:24.677Z checkpoint cycle-0001 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-17T01:07:25.297Z gate cycle-0001 qualityGate=NONE prAllowed=false
+2026-12-17T01:07:25.299Z checkpoint cycle-0001 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-17T01:07:25.311Z checkpoint cycle-0001 superstep=5 completed=[input,scout,triage,fix,gate] next=[]
+2026-12-17T01:07:25.314Z cycle cycle-0001 done status=failed report=[object Object]
+2026-12-17T01:07:25.314Z night-crew finish (duration-complete) completedCycles=1
+2026-12-17T01:08:20.055Z night-crew start pid=4421 run=run-2026-12-17 intervalMs=600000 durationMs=forever repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-17T01:08:20.057Z cycle cycle-0002 start
+2026-12-17T01:08:20.080Z checkpoint cycle-0002 superstep=0 completed=[input] next=[scout]
+2026-12-17T01:08:22.996Z scout cycle-0002 repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).
+2026-12-17T01:08:23.000Z checkpoint cycle-0002 superstep=1 completed=[input,scout] next=[triage]
+2026-12-17T01:08:23.051Z checkpoint cycle-0002 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-17T01:08:23.052Z fix cycle-0002 tirion=no safe fixes statusDoc=unchanged
+2026-12-17T01:08:23.053Z checkpoint cycle-0002 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-17T01:08:23.677Z gate cycle-0002 qualityGate=NONE prAllowed=false
+2026-12-17T01:08:23.678Z checkpoint cycle-0002 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-17T01:08:23.682Z checkpoint cycle-0002 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-17T01:08:23.684Z checkpoint cycle-0002 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:08:23.685Z checkpoint cycle-0002 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:08:23.686Z cycle cycle-0002 done status=succeeded
+2026-12-17T01:08:23.687Z night-crew finish (duration-complete) completedCycles=2
+2026-12-17T01:08:31.494Z night-crew start pid=4468 run=run-2026-12-17 intervalMs=600000 durationMs=forever repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-17T01:08:31.497Z cycle cycle-0003 start
+2026-12-17T01:08:31.520Z checkpoint cycle-0003 superstep=0 completed=[input] next=[scout]
+2026-12-17T01:08:31.525Z scout cycle-0003 holding 20000ms (pull-the-plug window)
+2026-12-17T01:08:33.828Z night-crew start pid=4481 run=run-2026-12-17 intervalMs=600000 durationMs=forever repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-17T01:08:33.830Z RESUMED in-flight cycle-0003 from checkpoint superstep=0
+2026-12-17T01:08:36.766Z scout cycle-0003 repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).
+2026-12-17T01:08:36.771Z checkpoint cycle-0003 superstep=1 completed=[input,scout] next=[triage]
+2026-12-17T01:08:36.824Z checkpoint cycle-0003 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-17T01:08:36.825Z fix cycle-0003 tirion=no safe fixes statusDoc=unchanged
+2026-12-17T01:08:36.826Z checkpoint cycle-0003 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-17T01:08:37.514Z gate cycle-0003 qualityGate=NONE prAllowed=false
+2026-12-17T01:08:37.516Z checkpoint cycle-0003 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-17T01:08:37.521Z checkpoint cycle-0003 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-17T01:08:37.523Z checkpoint cycle-0003 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:08:37.525Z checkpoint cycle-0003 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:08:37.526Z cycle cycle-0003 done status=succeeded
+2026-12-17T01:08:37.526Z night-crew finish (once-after-resume) completedCycles=3
+2026-12-17T01:11:12.340Z night-crew start pid=5022 run=run-2026-12-17 intervalMs=600000 durationMs=22200000 repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-17T01:11:12.342Z cycle cycle-0004 start
+2026-12-17T01:11:12.364Z checkpoint cycle-0004 superstep=0 completed=[input] next=[scout]
+2026-12-17T01:11:15.326Z scout cycle-0004 repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).
+2026-12-17T01:11:15.330Z checkpoint cycle-0004 superstep=1 completed=[input,scout] next=[triage]
+2026-12-17T01:11:15.379Z checkpoint cycle-0004 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-17T01:11:15.387Z fix cycle-0004 tirion=no safe fixes statusDoc=updated
+2026-12-17T01:11:15.388Z checkpoint cycle-0004 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-17T01:11:16.069Z gate cycle-0004 qualityGate=NONE prAllowed=false
+2026-12-17T01:11:16.071Z checkpoint cycle-0004 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-17T01:11:16.075Z checkpoint cycle-0004 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-17T01:11:16.076Z checkpoint cycle-0004 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:11:16.077Z checkpoint cycle-0004 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:11:16.078Z cycle cycle-0004 done status=succeeded
+2026-12-17T01:12:12.342Z heartbeat elapsedH=0.017 completedCycles=4
+2026-12-17T01:12:14.762Z push-log ok (hourly)
+2026-12-17T01:13:12.387Z heartbeat elapsedH=0.033 completedCycles=4

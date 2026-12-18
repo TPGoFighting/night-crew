@@ -1,0 +1,19 @@
+2026-12-17T01:11:12.340Z night-crew start pid=5022 run=run-2026-12-17 intervalMs=600000 durationMs=22200000 repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-17T01:11:12.342Z cycle cycle-0004 start
+2026-12-17T01:11:12.364Z checkpoint cycle-0004 superstep=0 completed=[input] next=[scout]
+(node:5022) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-17T01:11:15.326Z scout cycle-0004 repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).
+2026-12-17T01:11:15.330Z checkpoint cycle-0004 superstep=1 completed=[input,scout] next=[triage]
+2026-12-17T01:11:15.379Z checkpoint cycle-0004 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-17T01:11:15.387Z fix cycle-0004 tirion=no safe fixes statusDoc=updated
+2026-12-17T01:11:15.388Z checkpoint cycle-0004 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-17T01:11:16.069Z gate cycle-0004 qualityGate=NONE prAllowed=false
+2026-12-17T01:11:16.071Z checkpoint cycle-0004 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-17T01:11:16.075Z checkpoint cycle-0004 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-17T01:11:16.076Z checkpoint cycle-0004 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:11:16.077Z checkpoint cycle-0004 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-17T01:11:16.078Z cycle cycle-0004 done status=succeeded
+2026-12-17T01:12:12.342Z heartbeat elapsedH=0.017 completedCycles=4
+2026-12-17T01:12:14.762Z push-log ok (hourly)
+2026-12-17T01:13:12.387Z heartbeat elapsedH=0.033 completedCycles=4

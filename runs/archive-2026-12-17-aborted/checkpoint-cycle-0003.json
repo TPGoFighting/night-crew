@@ -1,0 +1,315 @@
+{
+  "workflowRunId": "workflow_run_05c3e7e4-e287-48f1-b6de-24014f66cb99",
+  "checkpoint": {
+    "id": "workflow_checkpoint_f00b3526-1e8c-4dba-a270-6fcf3e48e902",
+    "phase": "finished",
+    "superstep": 6,
+    "createdAt": "2026-12-17T01:08:37.524Z",
+    "completedNodeIds": [
+      "input",
+      "scout",
+      "triage",
+      "fix",
+      "gate",
+      "report",
+      "final"
+    ],
+    "scheduledNodeIds": [
+      "input",
+      "scout",
+      "triage",
+      "fix",
+      "gate",
+      "report",
+      "final"
+    ],
+    "matchedEdgeIds": [
+      "input-scout",
+      "scout-triage",
+      "triage-fix",
+      "fix-gate",
+      "gate-report",
+      "report-final"
+    ],
+    "nextNodeIds": [],
+    "state": {
+      "input": {
+        "cycleId": "cycle-0003"
+      },
+      "nodes": {
+        "input": {
+          "cycleId": "cycle-0003"
+        },
+        "scout": {
+          "id": "tool_call_3e09e920-8aef-4d04-a901-9dc68ab74b7a",
+          "name": "scout",
+          "ok": true,
+          "content": {
+            "summary": "repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s)."
+          },
+          "metadata": {
+            "durationMs": 2911
+          }
+        },
+        "triage": {
+          "id": "run_59ef6f2c-7708-4e1d-bf43-3c71fbd9f406",
+          "agentId": "triage",
+          "sessionId": "session_4176d863-da2c-4ff0-b79f-e7a393dad790",
+          "traceId": "trace_7a70bf9b-3221-4839-8c46-7112b496c7b8",
+          "content": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).",
+          "toolResults": [],
+          "learningItems": 0,
+          "memoriesWritten": 0
+        },
+        "fix": {
+          "id": "tool_call_dad19e55-dee8-4ded-8c29-1d2c95f9ba1c",
+          "name": "fix",
+          "ok": true,
+          "content": {
+            "tirion": {
+              "attempted": false,
+              "reason": "no safe fixes"
+            },
+            "statusDoc": {
+              "file": "docs/STATUS.md",
+              "changed": false
+            }
+          },
+          "metadata": {
+            "durationMs": 0
+          }
+        },
+        "gate": {
+          "id": "tool_call_aea920c4-18c6-487a-a45b-ff36b7a466a1",
+          "name": "gate",
+          "ok": true,
+          "content": {
+            "qualityGate": "NONE",
+            "prAllowed": false
+          },
+          "metadata": {
+            "durationMs": 688
+          }
+        },
+        "report": {
+          "id": "run_9dae394d-5cea-4230-885d-5386abeeb3eb",
+          "agentId": "reporter",
+          "sessionId": "session_ee6b5eed-4544-4025-8c8d-e464038264d0",
+          "traceId": "trace_27f818c2-12f2-4c07-84b7-2a88891ef2f8",
+          "content": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE.",
+          "toolResults": [],
+          "learningItems": 0,
+          "memoriesWritten": 0
+        },
+        "final": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE."
+      },
+      "steps": [
+        {
+          "nodeId": "input",
+          "kind": "input",
+          "status": "succeeded",
+          "superstep": 0,
+          "startedAt": "2026-12-17T01:08:31.514Z",
+          "endedAt": "2026-12-17T01:08:31.518Z",
+          "input": {
+            "cycleId": "cycle-0003"
+          },
+          "output": {
+            "cycleId": "cycle-0003"
+          }
+        },
+        {
+          "nodeId": "scout",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 1,
+          "startedAt": "2026-12-17T01:08:33.850Z",
+          "endedAt": "2026-12-17T01:08:36.768Z",
+          "input": {
+            "cycleId": "cycle-0003"
+          },
+          "output": {
+            "id": "tool_call_3e09e920-8aef-4d04-a901-9dc68ab74b7a",
+            "name": "scout",
+            "ok": true,
+            "content": {
+              "summary": "repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s)."
+            },
+            "metadata": {
+              "durationMs": 2911
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_3e09e920-8aef-4d04-a901-9dc68ab74b7a",
+            "name": "scout",
+            "ok": true,
+            "content": {
+              "summary": "repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s)."
+            },
+            "metadata": {
+              "durationMs": 2911
+            }
+          },
+          "attempts": 1
+        },
+        {
+          "nodeId": "triage",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 2,
+          "startedAt": "2026-12-17T01:08:36.772Z",
+          "endedAt": "2026-12-17T01:08:36.822Z",
+          "input": "FACTS: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).",
+          "output": {
+            "id": "run_59ef6f2c-7708-4e1d-bf43-3c71fbd9f406",
+            "agentId": "triage",
+            "sessionId": "session_4176d863-da2c-4ff0-b79f-e7a393dad790",
+            "traceId": "trace_7a70bf9b-3221-4839-8c46-7112b496c7b8",
+            "content": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_59ef6f2c-7708-4e1d-bf43-3c71fbd9f406",
+          "runtimeTraceId": "trace_7a70bf9b-3221-4839-8c46-7112b496c7b8"
+        },
+        {
+          "nodeId": "fix",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 3,
+          "startedAt": "2026-12-17T01:08:36.824Z",
+          "endedAt": "2026-12-17T01:08:36.825Z",
+          "input": {
+            "id": "run_59ef6f2c-7708-4e1d-bf43-3c71fbd9f406",
+            "agentId": "triage",
+            "sessionId": "session_4176d863-da2c-4ff0-b79f-e7a393dad790",
+            "traceId": "trace_7a70bf9b-3221-4839-8c46-7112b496c7b8",
+            "content": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "output": {
+            "id": "tool_call_dad19e55-dee8-4ded-8c29-1d2c95f9ba1c",
+            "name": "fix",
+            "ok": true,
+            "content": {
+              "tirion": {
+                "attempted": false,
+                "reason": "no safe fixes"
+              },
+              "statusDoc": {
+                "file": "docs/STATUS.md",
+                "changed": false
+              }
+            },
+            "metadata": {
+              "durationMs": 0
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_dad19e55-dee8-4ded-8c29-1d2c95f9ba1c",
+            "name": "fix",
+            "ok": true,
+            "content": {
+              "tirion": {
+                "attempted": false,
+                "reason": "no safe fixes"
+              },
+              "statusDoc": {
+                "file": "docs/STATUS.md",
+                "changed": false
+              }
+            },
+            "metadata": {
+              "durationMs": 0
+            }
+          }
+        },
+        {
+          "nodeId": "gate",
+          "kind": "tool",
+          "status": "succeeded",
+          "superstep": 4,
+          "startedAt": "2026-12-17T01:08:36.826Z",
+          "endedAt": "2026-12-17T01:08:37.515Z",
+          "input": {
+            "id": "tool_call_dad19e55-dee8-4ded-8c29-1d2c95f9ba1c",
+            "name": "fix",
+            "ok": true,
+            "content": {
+              "tirion": {
+                "attempted": false,
+                "reason": "no safe fixes"
+              },
+              "statusDoc": {
+                "file": "docs/STATUS.md",
+                "changed": false
+              }
+            },
+            "metadata": {
+              "durationMs": 0
+            }
+          },
+          "output": {
+            "id": "tool_call_aea920c4-18c6-487a-a45b-ff36b7a466a1",
+            "name": "gate",
+            "ok": true,
+            "content": {
+              "qualityGate": "NONE",
+              "prAllowed": false
+            },
+            "metadata": {
+              "durationMs": 688
+            }
+          },
+          "toolResult": {
+            "id": "tool_call_aea920c4-18c6-487a-a45b-ff36b7a466a1",
+            "name": "gate",
+            "ok": true,
+            "content": {
+              "qualityGate": "NONE",
+              "prAllowed": false
+            },
+            "metadata": {
+              "durationMs": 688
+            }
+          }
+        },
+        {
+          "nodeId": "report",
+          "kind": "agent",
+          "status": "succeeded",
+          "superstep": 5,
+          "startedAt": "2026-12-17T01:08:37.516Z",
+          "endedAt": "2026-12-17T01:08:37.520Z",
+          "input": "FACTS: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE.",
+          "output": {
+            "id": "run_9dae394d-5cea-4230-885d-5386abeeb3eb",
+            "agentId": "reporter",
+            "sessionId": "session_ee6b5eed-4544-4025-8c8d-e464038264d0",
+            "traceId": "trace_27f818c2-12f2-4c07-84b7-2a88891ef2f8",
+            "content": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE.",
+            "toolResults": [],
+            "learningItems": 0,
+            "memoriesWritten": 0
+          },
+          "runtimeRunId": "run_9dae394d-5cea-4230-885d-5386abeeb3eb",
+          "runtimeTraceId": "trace_27f818c2-12f2-4c07-84b7-2a88891ef2f8"
+        },
+        {
+          "nodeId": "final",
+          "kind": "output",
+          "status": "succeeded",
+          "superstep": 6,
+          "startedAt": "2026-12-17T01:08:37.521Z",
+          "endedAt": "2026-12-17T01:08:37.523Z",
+          "input": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE.",
+          "output": "Night crew brief: repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s). Quality gate: NONE."
+        }
+      ]
+    },
+    "graphFingerprint": "a11a9c6a0457c8d3af6c407657e49e8940cd0e48cde32a46c97b2056b1bf902c"
+  }
+}

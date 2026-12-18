@@ -1,6 +1,6 @@
 # 🌙 Night Crew — morning report
 
-Run `run-2026-12-17` started 2026-12-17T01:07:21.104Z; 4 patrol cycle(s) over ~0.07h unattended.
+Run `run-2026-12-18` started 2026-12-18T12:32:21.487Z; 1 patrol cycle(s) over ~0.00h unattended.
 
 ## Fixed / attempted
 

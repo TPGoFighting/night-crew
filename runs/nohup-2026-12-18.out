@@ -1,0 +1,17 @@
+2026-12-18T12:32:21.488Z night-crew start pid=2160 run=run-2026-12-18 intervalMs=600000 durationMs=22200000 repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-18T12:32:21.490Z cycle cycle-0001 start
+2026-12-18T12:32:21.513Z checkpoint cycle-0001 superstep=0 completed=[input] next=[scout]
+(node:2160) [OMEGA_WORKFLOW_TOOL_JOURNAL_ABSENT] Warning: tool calls re-run on resume: no durable tool journal. Set up a tool journal, or move effects after the last workflowInterrupt() call; see https://docs.futureagi.com/docs/omega/orchestration/workflows-execution#pause-inside-a-tool-step
+(Use `node --trace-warnings ...` to show where the warning was created)
+2026-12-18T12:32:25.408Z scout cycle-0001 repos=TPGoFighting/night-crew:ok TPGoFighting/context-triage:ok sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 0 item(s) need a human, 0 watch item(s).
+2026-12-18T12:32:25.411Z checkpoint cycle-0001 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T12:32:25.461Z checkpoint cycle-0001 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T12:32:25.462Z fix cycle-0001 tirion=no safe fixes statusDoc=updated
+2026-12-18T12:32:25.463Z checkpoint cycle-0001 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T12:32:26.187Z gate cycle-0001 qualityGate=NONE prAllowed=false
+2026-12-18T12:32:26.189Z checkpoint cycle-0001 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T12:32:26.194Z checkpoint cycle-0001 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T12:32:26.195Z checkpoint cycle-0001 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T12:32:26.196Z checkpoint cycle-0001 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T12:32:26.198Z cycle cycle-0001 done status=succeeded
+2026-12-18T12:33:21.534Z heartbeat elapsedH=0.017 completedCycles=1
