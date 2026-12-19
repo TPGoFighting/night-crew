@@ -1,0 +1,852 @@
+2026-12-18T19:09:28.099Z night-crew start pid=1807339 run=run-2026-12-19 intervalMs=600000 durationMs=22200000 repos=TPGoFighting/night-crew,TPGoFighting/context-triage
+2026-12-18T19:09:28.100Z cycle cycle-0001 start
+2026-12-18T19:09:28.121Z checkpoint cycle-0001 superstep=0 completed=[input] next=[scout]
+2026-12-18T19:09:31.032Z scout cycle-0001 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T19:09:31.035Z checkpoint cycle-0001 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T19:09:31.080Z checkpoint cycle-0001 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T19:09:31.083Z fix cycle-0001 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T19:09:31.084Z checkpoint cycle-0001 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T19:09:31.733Z gate cycle-0001 qualityGate=NONE prAllowed=false
+2026-12-18T19:09:31.735Z checkpoint cycle-0001 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T19:09:31.740Z checkpoint cycle-0001 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T19:09:31.743Z checkpoint cycle-0001 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:09:31.744Z checkpoint cycle-0001 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:09:31.745Z cycle cycle-0001 done status=succeeded
+2026-12-18T19:10:28.144Z heartbeat elapsedH=0.017 completedCycles=1
+2026-12-18T19:11:28.204Z heartbeat elapsedH=0.033 completedCycles=1
+2026-12-18T19:12:28.262Z heartbeat elapsedH=0.050 completedCycles=1
+2026-12-18T19:13:28.322Z heartbeat elapsedH=0.067 completedCycles=1
+2026-12-18T19:14:28.381Z heartbeat elapsedH=0.083 completedCycles=1
+2026-12-18T19:15:28.440Z heartbeat elapsedH=0.100 completedCycles=1
+2026-12-18T19:16:28.500Z heartbeat elapsedH=0.117 completedCycles=1
+2026-12-18T19:17:28.558Z heartbeat elapsedH=0.133 completedCycles=1
+2026-12-18T19:18:28.613Z heartbeat elapsedH=0.150 completedCycles=1
+2026-12-18T19:19:28.672Z heartbeat elapsedH=0.167 completedCycles=1
+2026-12-18T19:19:31.749Z cycle cycle-0002 start
+2026-12-18T19:19:31.753Z checkpoint cycle-0002 superstep=0 completed=[input] next=[scout]
+2026-12-18T19:19:34.848Z scout cycle-0002 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T19:19:34.850Z checkpoint cycle-0002 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T19:19:34.855Z checkpoint cycle-0002 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T19:19:34.856Z fix cycle-0002 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T19:19:34.857Z checkpoint cycle-0002 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T19:19:35.661Z gate cycle-0002 qualityGate=NONE prAllowed=false
+2026-12-18T19:19:35.662Z checkpoint cycle-0002 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T19:19:35.666Z checkpoint cycle-0002 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T19:19:35.667Z checkpoint cycle-0002 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:19:35.668Z checkpoint cycle-0002 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:19:35.669Z cycle cycle-0002 done status=succeeded
+2026-12-18T19:20:28.708Z heartbeat elapsedH=0.184 completedCycles=2
+2026-12-18T19:21:28.767Z heartbeat elapsedH=0.200 completedCycles=2
+2026-12-18T19:22:28.827Z heartbeat elapsedH=0.217 completedCycles=2
+2026-12-18T19:23:28.885Z heartbeat elapsedH=0.234 completedCycles=2
+2026-12-18T19:24:28.940Z heartbeat elapsedH=0.250 completedCycles=2
+2026-12-18T19:25:28.984Z heartbeat elapsedH=0.267 completedCycles=2
+2026-12-18T19:26:29.044Z heartbeat elapsedH=0.284 completedCycles=2
+2026-12-18T19:27:29.104Z heartbeat elapsedH=0.300 completedCycles=2
+2026-12-18T19:28:29.161Z heartbeat elapsedH=0.317 completedCycles=2
+2026-12-18T19:29:29.213Z heartbeat elapsedH=0.334 completedCycles=2
+2026-12-18T19:29:35.676Z cycle cycle-0003 start
+2026-12-18T19:29:35.679Z checkpoint cycle-0003 superstep=0 completed=[input] next=[scout]
+2026-12-18T19:29:38.708Z scout cycle-0003 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T19:29:38.709Z checkpoint cycle-0003 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T19:29:38.714Z checkpoint cycle-0003 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T19:29:38.717Z fix cycle-0003 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T19:29:38.718Z checkpoint cycle-0003 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T19:29:39.658Z gate cycle-0003 qualityGate=NONE prAllowed=false
+2026-12-18T19:29:39.659Z checkpoint cycle-0003 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T19:29:39.663Z checkpoint cycle-0003 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T19:29:39.664Z checkpoint cycle-0003 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:29:39.665Z checkpoint cycle-0003 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:29:39.666Z cycle cycle-0003 done status=succeeded
+2026-12-18T19:30:29.247Z heartbeat elapsedH=0.350 completedCycles=3
+2026-12-18T19:31:29.305Z heartbeat elapsedH=0.367 completedCycles=3
+2026-12-18T19:32:29.361Z heartbeat elapsedH=0.384 completedCycles=3
+2026-12-18T19:33:29.421Z heartbeat elapsedH=0.400 completedCycles=3
+2026-12-18T19:34:29.481Z heartbeat elapsedH=0.417 completedCycles=3
+2026-12-18T19:35:29.541Z heartbeat elapsedH=0.434 completedCycles=3
+2026-12-18T19:36:29.588Z heartbeat elapsedH=0.450 completedCycles=3
+2026-12-18T19:37:29.647Z heartbeat elapsedH=0.467 completedCycles=3
+2026-12-18T19:38:29.702Z heartbeat elapsedH=0.484 completedCycles=3
+2026-12-18T19:39:29.761Z heartbeat elapsedH=0.500 completedCycles=3
+2026-12-18T19:39:39.668Z cycle cycle-0004 start
+2026-12-18T19:39:39.671Z checkpoint cycle-0004 superstep=0 completed=[input] next=[scout]
+2026-12-18T19:39:42.466Z scout cycle-0004 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T19:39:42.468Z checkpoint cycle-0004 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T19:39:42.470Z checkpoint cycle-0004 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T19:39:42.472Z fix cycle-0004 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T19:39:42.473Z checkpoint cycle-0004 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T19:39:43.169Z gate cycle-0004 qualityGate=NONE prAllowed=false
+2026-12-18T19:39:43.170Z checkpoint cycle-0004 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T19:39:43.177Z checkpoint cycle-0004 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T19:39:43.178Z checkpoint cycle-0004 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:39:43.179Z checkpoint cycle-0004 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:39:43.180Z cycle cycle-0004 done status=succeeded
+2026-12-18T19:40:29.793Z heartbeat elapsedH=0.517 completedCycles=4
+2026-12-18T19:41:29.851Z heartbeat elapsedH=0.534 completedCycles=4
+2026-12-18T19:42:29.904Z heartbeat elapsedH=0.551 completedCycles=4
+2026-12-18T19:43:29.956Z heartbeat elapsedH=0.567 completedCycles=4
+2026-12-18T19:44:30.013Z heartbeat elapsedH=0.584 completedCycles=4
+2026-12-18T19:45:30.073Z heartbeat elapsedH=0.601 completedCycles=4
+2026-12-18T19:46:30.132Z heartbeat elapsedH=0.617 completedCycles=4
+2026-12-18T19:47:30.187Z heartbeat elapsedH=0.634 completedCycles=4
+2026-12-18T19:48:30.244Z heartbeat elapsedH=0.651 completedCycles=4
+2026-12-18T19:49:30.304Z heartbeat elapsedH=0.667 completedCycles=4
+2026-12-18T19:49:43.187Z cycle cycle-0005 start
+2026-12-18T19:49:43.190Z checkpoint cycle-0005 superstep=0 completed=[input] next=[scout]
+2026-12-18T19:49:45.546Z scout cycle-0005 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T19:49:45.548Z checkpoint cycle-0005 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T19:49:45.555Z checkpoint cycle-0005 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T19:49:45.555Z fix cycle-0005 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T19:49:45.556Z checkpoint cycle-0005 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T19:49:46.208Z gate cycle-0005 qualityGate=NONE prAllowed=false
+2026-12-18T19:49:46.209Z checkpoint cycle-0005 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T19:49:46.213Z checkpoint cycle-0005 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T19:49:46.213Z checkpoint cycle-0005 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:49:46.214Z checkpoint cycle-0005 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:49:46.214Z cycle cycle-0005 done status=succeeded
+2026-12-18T19:50:30.333Z heartbeat elapsedH=0.684 completedCycles=5
+2026-12-18T19:51:30.390Z heartbeat elapsedH=0.701 completedCycles=5
+2026-12-18T19:52:30.449Z heartbeat elapsedH=0.717 completedCycles=5
+2026-12-18T19:53:30.504Z heartbeat elapsedH=0.734 completedCycles=5
+2026-12-18T19:54:30.558Z heartbeat elapsedH=0.751 completedCycles=5
+2026-12-18T19:55:30.616Z heartbeat elapsedH=0.767 completedCycles=5
+2026-12-18T19:56:30.675Z heartbeat elapsedH=0.784 completedCycles=5
+2026-12-18T19:57:30.733Z heartbeat elapsedH=0.801 completedCycles=5
+2026-12-18T19:58:30.792Z heartbeat elapsedH=0.817 completedCycles=5
+2026-12-18T19:59:30.849Z heartbeat elapsedH=0.834 completedCycles=5
+2026-12-18T19:59:46.219Z cycle cycle-0006 start
+2026-12-18T19:59:46.221Z checkpoint cycle-0006 superstep=0 completed=[input] next=[scout]
+2026-12-18T19:59:48.968Z scout cycle-0006 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T19:59:48.969Z checkpoint cycle-0006 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T19:59:48.972Z checkpoint cycle-0006 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T19:59:48.972Z fix cycle-0006 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T19:59:48.973Z checkpoint cycle-0006 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T19:59:49.631Z gate cycle-0006 qualityGate=NONE prAllowed=false
+2026-12-18T19:59:49.632Z checkpoint cycle-0006 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T19:59:49.636Z checkpoint cycle-0006 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T19:59:49.637Z checkpoint cycle-0006 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:59:49.638Z checkpoint cycle-0006 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T19:59:49.638Z cycle cycle-0006 done status=succeeded
+2026-12-18T20:00:30.876Z heartbeat elapsedH=0.851 completedCycles=6
+2026-12-18T20:01:30.936Z heartbeat elapsedH=0.867 completedCycles=6
+2026-12-18T20:02:30.995Z heartbeat elapsedH=0.884 completedCycles=6
+2026-12-18T20:03:31.043Z heartbeat elapsedH=0.901 completedCycles=6
+2026-12-18T20:04:31.103Z heartbeat elapsedH=0.918 completedCycles=6
+2026-12-18T20:05:31.163Z heartbeat elapsedH=0.934 completedCycles=6
+2026-12-18T20:06:31.220Z heartbeat elapsedH=0.951 completedCycles=6
+2026-12-18T20:07:31.275Z heartbeat elapsedH=0.968 completedCycles=6
+2026-12-18T20:08:31.335Z heartbeat elapsedH=0.984 completedCycles=6
+2026-12-18T20:09:31.395Z heartbeat elapsedH=1.001 completedCycles=6
+2026-12-18T20:09:49.682Z cycle cycle-0007 start
+2026-12-18T20:09:49.974Z checkpoint cycle-0007 superstep=0 completed=[input] next=[scout]
+2026-12-18T20:09:53.045Z scout cycle-0007 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T20:09:53.071Z checkpoint cycle-0007 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T20:09:53.220Z checkpoint cycle-0007 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T20:09:53.223Z fix cycle-0007 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T20:09:53.227Z checkpoint cycle-0007 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T20:09:53.905Z gate cycle-0007 qualityGate=NONE prAllowed=false
+2026-12-18T20:09:53.907Z checkpoint cycle-0007 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T20:09:53.915Z checkpoint cycle-0007 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T20:09:53.916Z checkpoint cycle-0007 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:09:53.918Z checkpoint cycle-0007 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:09:53.921Z cycle cycle-0007 done status=succeeded
+2026-12-18T20:10:31.412Z heartbeat elapsedH=1.018 completedCycles=7
+2026-12-18T20:11:31.468Z heartbeat elapsedH=1.034 completedCycles=7
+2026-12-18T20:12:31.523Z heartbeat elapsedH=1.051 completedCycles=7
+2026-12-18T20:13:31.583Z heartbeat elapsedH=1.068 completedCycles=7
+2026-12-18T20:14:31.632Z heartbeat elapsedH=1.084 completedCycles=7
+2026-12-18T20:15:31.692Z heartbeat elapsedH=1.101 completedCycles=7
+2026-12-18T20:16:31.751Z heartbeat elapsedH=1.118 completedCycles=7
+2026-12-18T20:17:31.811Z heartbeat elapsedH=1.134 completedCycles=7
+2026-12-18T20:18:31.869Z heartbeat elapsedH=1.151 completedCycles=7
+2026-12-18T20:19:31.929Z heartbeat elapsedH=1.168 completedCycles=7
+2026-12-18T20:19:53.946Z cycle cycle-0008 start
+2026-12-18T20:19:53.950Z checkpoint cycle-0008 superstep=0 completed=[input] next=[scout]
+2026-12-18T20:19:56.445Z scout cycle-0008 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T20:19:56.449Z checkpoint cycle-0008 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T20:19:56.453Z checkpoint cycle-0008 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T20:19:56.454Z fix cycle-0008 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T20:19:56.454Z checkpoint cycle-0008 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T20:19:57.094Z gate cycle-0008 qualityGate=NONE prAllowed=false
+2026-12-18T20:19:57.099Z checkpoint cycle-0008 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T20:19:57.104Z checkpoint cycle-0008 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T20:19:57.105Z checkpoint cycle-0008 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:19:57.107Z checkpoint cycle-0008 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:19:57.107Z cycle cycle-0008 done status=succeeded
+2026-12-18T20:20:31.946Z heartbeat elapsedH=1.184 completedCycles=8
+2026-12-18T20:21:32.004Z heartbeat elapsedH=1.201 completedCycles=8
+2026-12-18T20:22:32.061Z heartbeat elapsedH=1.218 completedCycles=8
+2026-12-18T20:23:32.115Z heartbeat elapsedH=1.234 completedCycles=8
+2026-12-18T20:24:32.175Z heartbeat elapsedH=1.251 completedCycles=8
+2026-12-18T20:25:32.227Z heartbeat elapsedH=1.268 completedCycles=8
+2026-12-18T20:26:32.287Z heartbeat elapsedH=1.284 completedCycles=8
+2026-12-18T20:27:32.345Z heartbeat elapsedH=1.301 completedCycles=8
+2026-12-18T20:28:32.405Z heartbeat elapsedH=1.318 completedCycles=8
+2026-12-18T20:29:32.462Z heartbeat elapsedH=1.335 completedCycles=8
+2026-12-18T20:29:57.127Z cycle cycle-0009 start
+2026-12-18T20:29:57.141Z checkpoint cycle-0009 superstep=0 completed=[input] next=[scout]
+2026-12-18T20:29:59.782Z scout cycle-0009 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T20:29:59.783Z checkpoint cycle-0009 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T20:29:59.790Z checkpoint cycle-0009 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T20:29:59.791Z fix cycle-0009 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T20:29:59.792Z checkpoint cycle-0009 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T20:30:00.502Z gate cycle-0009 qualityGate=NONE prAllowed=false
+2026-12-18T20:30:00.507Z checkpoint cycle-0009 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T20:30:00.517Z checkpoint cycle-0009 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T20:30:00.518Z checkpoint cycle-0009 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:30:00.519Z checkpoint cycle-0009 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:30:00.519Z cycle cycle-0009 done status=succeeded
+2026-12-18T20:30:32.480Z heartbeat elapsedH=1.351 completedCycles=9
+2026-12-18T20:31:32.540Z heartbeat elapsedH=1.368 completedCycles=9
+2026-12-18T20:32:32.597Z heartbeat elapsedH=1.385 completedCycles=9
+2026-12-18T20:33:32.657Z heartbeat elapsedH=1.401 completedCycles=9
+2026-12-18T20:34:32.717Z heartbeat elapsedH=1.418 completedCycles=9
+2026-12-18T20:35:32.777Z heartbeat elapsedH=1.435 completedCycles=9
+2026-12-18T20:36:32.835Z heartbeat elapsedH=1.451 completedCycles=9
+2026-12-18T20:37:32.889Z heartbeat elapsedH=1.468 completedCycles=9
+2026-12-18T20:38:32.948Z heartbeat elapsedH=1.485 completedCycles=9
+2026-12-18T20:39:33.006Z heartbeat elapsedH=1.501 completedCycles=9
+2026-12-18T20:40:00.548Z cycle cycle-0010 start
+2026-12-18T20:40:00.551Z checkpoint cycle-0010 superstep=0 completed=[input] next=[scout]
+2026-12-18T20:40:03.536Z scout cycle-0010 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T20:40:03.537Z checkpoint cycle-0010 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T20:40:03.541Z checkpoint cycle-0010 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T20:40:03.542Z fix cycle-0010 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T20:40:03.546Z checkpoint cycle-0010 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T20:40:04.467Z gate cycle-0010 qualityGate=NONE prAllowed=false
+2026-12-18T20:40:04.469Z checkpoint cycle-0010 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T20:40:04.474Z checkpoint cycle-0010 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T20:40:04.476Z checkpoint cycle-0010 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:40:04.478Z checkpoint cycle-0010 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:40:04.478Z cycle cycle-0010 done status=succeeded
+2026-12-18T20:40:33.021Z heartbeat elapsedH=1.518 completedCycles=10
+2026-12-18T20:41:33.076Z heartbeat elapsedH=1.535 completedCycles=10
+2026-12-18T20:42:33.136Z heartbeat elapsedH=1.551 completedCycles=10
+2026-12-18T20:43:33.196Z heartbeat elapsedH=1.568 completedCycles=10
+2026-12-18T20:44:33.249Z heartbeat elapsedH=1.585 completedCycles=10
+2026-12-18T20:45:33.305Z heartbeat elapsedH=1.601 completedCycles=10
+2026-12-18T20:46:33.364Z heartbeat elapsedH=1.618 completedCycles=10
+2026-12-18T20:47:33.424Z heartbeat elapsedH=1.635 completedCycles=10
+2026-12-18T20:48:33.484Z heartbeat elapsedH=1.651 completedCycles=10
+2026-12-18T20:49:33.537Z heartbeat elapsedH=1.668 completedCycles=10
+2026-12-18T20:50:04.507Z cycle cycle-0011 start
+2026-12-18T20:50:04.509Z checkpoint cycle-0011 superstep=0 completed=[input] next=[scout]
+2026-12-18T20:50:07.166Z scout cycle-0011 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T20:50:07.167Z checkpoint cycle-0011 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T20:50:07.181Z checkpoint cycle-0011 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T20:50:07.181Z fix cycle-0011 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T20:50:07.182Z checkpoint cycle-0011 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T20:50:07.864Z gate cycle-0011 qualityGate=NONE prAllowed=false
+2026-12-18T20:50:07.866Z checkpoint cycle-0011 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T20:50:07.872Z checkpoint cycle-0011 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T20:50:07.873Z checkpoint cycle-0011 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:50:07.874Z checkpoint cycle-0011 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T20:50:07.875Z cycle cycle-0011 done status=succeeded
+2026-12-18T20:50:33.547Z heartbeat elapsedH=1.685 completedCycles=11
+2026-12-18T20:51:33.593Z heartbeat elapsedH=1.702 completedCycles=11
+2026-12-18T20:52:33.652Z heartbeat elapsedH=1.718 completedCycles=11
+2026-12-18T20:53:33.708Z heartbeat elapsedH=1.735 completedCycles=11
+2026-12-18T20:54:33.768Z heartbeat elapsedH=1.752 completedCycles=11
+2026-12-18T20:55:33.829Z heartbeat elapsedH=1.768 completedCycles=11
+2026-12-18T20:56:33.880Z heartbeat elapsedH=1.785 completedCycles=11
+2026-12-18T20:57:33.940Z heartbeat elapsedH=1.802 completedCycles=11
+2026-12-18T20:58:34.000Z heartbeat elapsedH=1.818 completedCycles=11
+2026-12-18T20:59:34.060Z heartbeat elapsedH=1.835 completedCycles=11
+2026-12-18T21:00:07.909Z cycle cycle-0012 start
+2026-12-18T21:00:07.916Z checkpoint cycle-0012 superstep=0 completed=[input] next=[scout]
+2026-12-18T21:00:10.433Z scout cycle-0012 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T21:00:10.435Z checkpoint cycle-0012 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T21:00:10.442Z checkpoint cycle-0012 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T21:00:10.443Z fix cycle-0012 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T21:00:10.444Z checkpoint cycle-0012 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T21:00:11.091Z gate cycle-0012 qualityGate=NONE prAllowed=false
+2026-12-18T21:00:11.094Z checkpoint cycle-0012 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T21:00:11.101Z checkpoint cycle-0012 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T21:00:11.102Z checkpoint cycle-0012 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:00:11.103Z checkpoint cycle-0012 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:00:11.110Z cycle cycle-0012 done status=succeeded
+2026-12-18T21:00:34.066Z heartbeat elapsedH=1.852 completedCycles=12
+2026-12-18T21:01:34.127Z heartbeat elapsedH=1.868 completedCycles=12
+2026-12-18T21:02:34.186Z heartbeat elapsedH=1.885 completedCycles=12
+2026-12-18T21:03:34.245Z heartbeat elapsedH=1.902 completedCycles=12
+2026-12-18T21:04:34.305Z heartbeat elapsedH=1.918 completedCycles=12
+2026-12-18T21:05:34.364Z heartbeat elapsedH=1.935 completedCycles=12
+2026-12-18T21:06:34.423Z heartbeat elapsedH=1.952 completedCycles=12
+2026-12-18T21:07:34.476Z heartbeat elapsedH=1.968 completedCycles=12
+2026-12-18T21:08:34.536Z heartbeat elapsedH=1.985 completedCycles=12
+2026-12-18T21:09:34.596Z heartbeat elapsedH=2.002 completedCycles=12
+2026-12-18T21:10:11.145Z cycle cycle-0013 start
+2026-12-18T21:10:11.148Z checkpoint cycle-0013 superstep=0 completed=[input] next=[scout]
+2026-12-18T21:10:13.603Z scout cycle-0013 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T21:10:13.606Z checkpoint cycle-0013 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T21:10:13.616Z checkpoint cycle-0013 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T21:10:13.617Z fix cycle-0013 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T21:10:13.618Z checkpoint cycle-0013 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T21:10:14.273Z gate cycle-0013 qualityGate=NONE prAllowed=false
+2026-12-18T21:10:14.274Z checkpoint cycle-0013 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T21:10:14.277Z checkpoint cycle-0013 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T21:10:14.278Z checkpoint cycle-0013 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:10:14.278Z checkpoint cycle-0013 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:10:14.279Z cycle cycle-0013 done status=succeeded
+2026-12-18T21:10:34.602Z heartbeat elapsedH=2.018 completedCycles=13
+2026-12-18T21:11:34.661Z heartbeat elapsedH=2.035 completedCycles=13
+2026-12-18T21:12:34.721Z heartbeat elapsedH=2.052 completedCycles=13
+2026-12-18T21:13:34.780Z heartbeat elapsedH=2.069 completedCycles=13
+2026-12-18T21:14:34.837Z heartbeat elapsedH=2.085 completedCycles=13
+2026-12-18T21:15:34.895Z heartbeat elapsedH=2.102 completedCycles=13
+2026-12-18T21:16:34.953Z heartbeat elapsedH=2.119 completedCycles=13
+2026-12-18T21:17:35.013Z heartbeat elapsedH=2.135 completedCycles=13
+2026-12-18T21:18:35.073Z heartbeat elapsedH=2.152 completedCycles=13
+2026-12-18T21:19:35.133Z heartbeat elapsedH=2.169 completedCycles=13
+2026-12-18T21:20:14.320Z cycle cycle-0014 start
+2026-12-18T21:20:14.323Z checkpoint cycle-0014 superstep=0 completed=[input] next=[scout]
+2026-12-18T21:20:16.820Z scout cycle-0014 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T21:20:16.821Z checkpoint cycle-0014 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T21:20:16.823Z checkpoint cycle-0014 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T21:20:16.824Z fix cycle-0014 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T21:20:16.825Z checkpoint cycle-0014 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T21:20:18.006Z gate cycle-0014 qualityGate=NONE prAllowed=false
+2026-12-18T21:20:18.021Z checkpoint cycle-0014 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T21:20:18.070Z checkpoint cycle-0014 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T21:20:18.082Z checkpoint cycle-0014 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:20:18.162Z checkpoint cycle-0014 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:20:18.168Z cycle cycle-0014 done status=succeeded
+2026-12-18T21:20:35.136Z heartbeat elapsedH=2.185 completedCycles=14
+2026-12-18T21:21:35.196Z heartbeat elapsedH=2.202 completedCycles=14
+2026-12-18T21:22:35.256Z heartbeat elapsedH=2.219 completedCycles=14
+2026-12-18T21:23:35.314Z heartbeat elapsedH=2.235 completedCycles=14
+2026-12-18T21:24:35.374Z heartbeat elapsedH=2.252 completedCycles=14
+2026-12-18T21:25:35.434Z heartbeat elapsedH=2.269 completedCycles=14
+2026-12-18T21:26:35.493Z heartbeat elapsedH=2.285 completedCycles=14
+2026-12-18T21:27:35.554Z heartbeat elapsedH=2.302 completedCycles=14
+2026-12-18T21:28:35.607Z heartbeat elapsedH=2.319 completedCycles=14
+2026-12-18T21:29:35.667Z heartbeat elapsedH=2.335 completedCycles=14
+2026-12-18T21:30:18.213Z cycle cycle-0015 start
+2026-12-18T21:30:18.215Z checkpoint cycle-0015 superstep=0 completed=[input] next=[scout]
+2026-12-18T21:30:20.794Z scout cycle-0015 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T21:30:20.795Z checkpoint cycle-0015 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T21:30:20.799Z checkpoint cycle-0015 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T21:30:20.799Z fix cycle-0015 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T21:30:20.801Z checkpoint cycle-0015 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T21:30:21.496Z gate cycle-0015 qualityGate=NONE prAllowed=false
+2026-12-18T21:30:21.498Z checkpoint cycle-0015 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T21:30:21.501Z checkpoint cycle-0015 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T21:30:21.501Z checkpoint cycle-0015 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:30:21.504Z checkpoint cycle-0015 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:30:21.505Z cycle cycle-0015 done status=succeeded
+2026-12-18T21:30:35.667Z heartbeat elapsedH=2.352 completedCycles=15
+2026-12-18T21:31:35.721Z heartbeat elapsedH=2.369 completedCycles=15
+2026-12-18T21:32:35.779Z heartbeat elapsedH=2.385 completedCycles=15
+2026-12-18T21:33:35.839Z heartbeat elapsedH=2.402 completedCycles=15
+2026-12-18T21:34:35.899Z heartbeat elapsedH=2.419 completedCycles=15
+2026-12-18T21:35:35.956Z heartbeat elapsedH=2.436 completedCycles=15
+2026-12-18T21:36:36.005Z heartbeat elapsedH=2.452 completedCycles=15
+2026-12-18T21:37:36.054Z heartbeat elapsedH=2.469 completedCycles=15
+2026-12-18T21:38:36.113Z heartbeat elapsedH=2.486 completedCycles=15
+2026-12-18T21:39:36.171Z heartbeat elapsedH=2.502 completedCycles=15
+2026-12-18T21:40:21.538Z cycle cycle-0016 start
+2026-12-18T21:40:21.540Z checkpoint cycle-0016 superstep=0 completed=[input] next=[scout]
+2026-12-18T21:40:24.138Z scout cycle-0016 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T21:40:24.139Z checkpoint cycle-0016 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T21:40:24.141Z checkpoint cycle-0016 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T21:40:24.142Z fix cycle-0016 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T21:40:24.143Z checkpoint cycle-0016 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T21:40:24.816Z gate cycle-0016 qualityGate=NONE prAllowed=false
+2026-12-18T21:40:24.817Z checkpoint cycle-0016 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T21:40:24.820Z checkpoint cycle-0016 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T21:40:24.823Z checkpoint cycle-0016 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:40:24.825Z checkpoint cycle-0016 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:40:24.826Z cycle cycle-0016 done status=succeeded
+2026-12-18T21:40:36.179Z heartbeat elapsedH=2.519 completedCycles=16
+2026-12-18T21:41:36.217Z heartbeat elapsedH=2.536 completedCycles=16
+2026-12-18T21:42:36.276Z heartbeat elapsedH=2.552 completedCycles=16
+2026-12-18T21:43:36.336Z heartbeat elapsedH=2.569 completedCycles=16
+2026-12-18T21:44:36.393Z heartbeat elapsedH=2.586 completedCycles=16
+2026-12-18T21:45:36.450Z heartbeat elapsedH=2.602 completedCycles=16
+2026-12-18T21:46:36.499Z heartbeat elapsedH=2.619 completedCycles=16
+2026-12-18T21:47:36.551Z heartbeat elapsedH=2.636 completedCycles=16
+2026-12-18T21:48:36.611Z heartbeat elapsedH=2.652 completedCycles=16
+2026-12-18T21:49:36.646Z heartbeat elapsedH=2.669 completedCycles=16
+2026-12-18T21:50:24.875Z cycle cycle-0017 start
+2026-12-18T21:50:24.876Z checkpoint cycle-0017 superstep=0 completed=[input] next=[scout]
+2026-12-18T21:50:27.317Z scout cycle-0017 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T21:50:27.318Z checkpoint cycle-0017 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T21:50:27.321Z checkpoint cycle-0017 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T21:50:27.322Z fix cycle-0017 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T21:50:27.327Z checkpoint cycle-0017 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T21:50:28.032Z gate cycle-0017 qualityGate=NONE prAllowed=false
+2026-12-18T21:50:28.033Z checkpoint cycle-0017 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T21:50:28.036Z checkpoint cycle-0017 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T21:50:28.037Z checkpoint cycle-0017 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:50:28.039Z checkpoint cycle-0017 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T21:50:28.040Z cycle cycle-0017 done status=succeeded
+2026-12-18T21:50:36.651Z heartbeat elapsedH=2.686 completedCycles=17
+2026-12-18T21:51:36.697Z heartbeat elapsedH=2.702 completedCycles=17
+2026-12-18T21:52:36.756Z heartbeat elapsedH=2.719 completedCycles=17
+2026-12-18T21:53:36.808Z heartbeat elapsedH=2.736 completedCycles=17
+2026-12-18T21:54:36.866Z heartbeat elapsedH=2.752 completedCycles=17
+2026-12-18T21:55:36.905Z heartbeat elapsedH=2.769 completedCycles=17
+2026-12-18T21:56:36.965Z heartbeat elapsedH=2.786 completedCycles=17
+2026-12-18T21:57:37.025Z heartbeat elapsedH=2.802 completedCycles=17
+2026-12-18T21:58:37.085Z heartbeat elapsedH=2.819 completedCycles=17
+2026-12-18T21:59:37.145Z heartbeat elapsedH=2.836 completedCycles=17
+2026-12-18T22:00:28.085Z cycle cycle-0018 start
+2026-12-18T22:00:28.087Z checkpoint cycle-0018 superstep=0 completed=[input] next=[scout]
+2026-12-18T22:00:30.827Z scout cycle-0018 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T22:00:30.828Z checkpoint cycle-0018 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T22:00:30.831Z checkpoint cycle-0018 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T22:00:30.832Z fix cycle-0018 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T22:00:30.834Z checkpoint cycle-0018 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T22:00:31.563Z gate cycle-0018 qualityGate=NONE prAllowed=false
+2026-12-18T22:00:31.566Z checkpoint cycle-0018 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T22:00:31.570Z checkpoint cycle-0018 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T22:00:31.572Z checkpoint cycle-0018 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:00:31.573Z checkpoint cycle-0018 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:00:31.573Z cycle cycle-0018 done status=succeeded
+2026-12-18T22:00:37.146Z heartbeat elapsedH=2.853 completedCycles=18
+2026-12-18T22:01:37.197Z heartbeat elapsedH=2.869 completedCycles=18
+2026-12-18T22:02:37.257Z heartbeat elapsedH=2.886 completedCycles=18
+2026-12-18T22:03:37.314Z heartbeat elapsedH=2.903 completedCycles=18
+2026-12-18T22:04:37.369Z heartbeat elapsedH=2.919 completedCycles=18
+2026-12-18T22:05:37.428Z heartbeat elapsedH=2.936 completedCycles=18
+2026-12-18T22:06:37.484Z heartbeat elapsedH=2.953 completedCycles=18
+2026-12-18T22:07:37.542Z heartbeat elapsedH=2.969 completedCycles=18
+2026-12-18T22:08:37.598Z heartbeat elapsedH=2.986 completedCycles=18
+2026-12-18T22:09:37.658Z heartbeat elapsedH=3.003 completedCycles=18
+2026-12-18T22:10:31.626Z cycle cycle-0019 start
+2026-12-18T22:10:31.628Z checkpoint cycle-0019 superstep=0 completed=[input] next=[scout]
+2026-12-18T22:10:34.186Z scout cycle-0019 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T22:10:34.187Z checkpoint cycle-0019 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T22:10:34.192Z checkpoint cycle-0019 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T22:10:34.192Z fix cycle-0019 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T22:10:34.193Z checkpoint cycle-0019 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T22:10:34.859Z gate cycle-0019 qualityGate=NONE prAllowed=false
+2026-12-18T22:10:34.862Z checkpoint cycle-0019 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T22:10:34.865Z checkpoint cycle-0019 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T22:10:34.866Z checkpoint cycle-0019 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:10:34.867Z checkpoint cycle-0019 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:10:34.867Z cycle cycle-0019 done status=succeeded
+2026-12-18T22:10:37.659Z heartbeat elapsedH=3.019 completedCycles=19
+2026-12-18T22:11:37.705Z heartbeat elapsedH=3.036 completedCycles=19
+2026-12-18T22:12:37.764Z heartbeat elapsedH=3.053 completedCycles=19
+2026-12-18T22:13:37.823Z heartbeat elapsedH=3.069 completedCycles=19
+2026-12-18T22:14:37.883Z heartbeat elapsedH=3.086 completedCycles=19
+2026-12-18T22:15:37.943Z heartbeat elapsedH=3.103 completedCycles=19
+2026-12-18T22:16:38.003Z heartbeat elapsedH=3.119 completedCycles=19
+2026-12-18T22:17:38.062Z heartbeat elapsedH=3.136 completedCycles=19
+2026-12-18T22:18:38.120Z heartbeat elapsedH=3.153 completedCycles=19
+2026-12-18T22:19:38.180Z heartbeat elapsedH=3.169 completedCycles=19
+2026-12-18T22:20:34.921Z cycle cycle-0020 start
+2026-12-18T22:20:34.923Z checkpoint cycle-0020 superstep=0 completed=[input] next=[scout]
+2026-12-18T22:20:37.445Z scout cycle-0020 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T22:20:37.447Z checkpoint cycle-0020 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T22:20:37.455Z checkpoint cycle-0020 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T22:20:37.457Z fix cycle-0020 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T22:20:37.458Z checkpoint cycle-0020 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T22:20:38.150Z gate cycle-0020 qualityGate=NONE prAllowed=false
+2026-12-18T22:20:38.152Z checkpoint cycle-0020 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T22:20:38.155Z checkpoint cycle-0020 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T22:20:38.156Z checkpoint cycle-0020 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:20:38.157Z checkpoint cycle-0020 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:20:38.158Z cycle cycle-0020 done status=succeeded
+2026-12-18T22:20:38.180Z heartbeat elapsedH=3.186 completedCycles=20
+2026-12-18T22:21:38.226Z heartbeat elapsedH=3.203 completedCycles=20
+2026-12-18T22:22:38.281Z heartbeat elapsedH=3.219 completedCycles=20
+2026-12-18T22:23:38.340Z heartbeat elapsedH=3.236 completedCycles=20
+2026-12-18T22:24:38.398Z heartbeat elapsedH=3.253 completedCycles=20
+2026-12-18T22:25:38.456Z heartbeat elapsedH=3.270 completedCycles=20
+2026-12-18T22:26:38.516Z heartbeat elapsedH=3.286 completedCycles=20
+2026-12-18T22:27:38.575Z heartbeat elapsedH=3.303 completedCycles=20
+2026-12-18T22:28:38.632Z heartbeat elapsedH=3.320 completedCycles=20
+2026-12-18T22:29:38.690Z heartbeat elapsedH=3.336 completedCycles=20
+2026-12-18T22:30:38.216Z cycle cycle-0021 start
+2026-12-18T22:30:38.218Z checkpoint cycle-0021 superstep=0 completed=[input] next=[scout]
+2026-12-18T22:30:38.690Z heartbeat elapsedH=3.353 completedCycles=20
+2026-12-18T22:30:40.736Z scout cycle-0021 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T22:30:40.738Z checkpoint cycle-0021 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T22:30:40.742Z checkpoint cycle-0021 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T22:30:40.743Z fix cycle-0021 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T22:30:40.745Z checkpoint cycle-0021 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T22:30:41.414Z gate cycle-0021 qualityGate=NONE prAllowed=false
+2026-12-18T22:30:41.417Z checkpoint cycle-0021 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T22:30:41.439Z checkpoint cycle-0021 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T22:30:41.440Z checkpoint cycle-0021 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:30:41.440Z checkpoint cycle-0021 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:30:41.441Z cycle cycle-0021 done status=succeeded
+2026-12-18T22:31:38.716Z heartbeat elapsedH=3.370 completedCycles=21
+2026-12-18T22:32:38.776Z heartbeat elapsedH=3.386 completedCycles=21
+2026-12-18T22:33:38.836Z heartbeat elapsedH=3.403 completedCycles=21
+2026-12-18T22:34:38.896Z heartbeat elapsedH=3.420 completedCycles=21
+2026-12-18T22:35:38.954Z heartbeat elapsedH=3.436 completedCycles=21
+2026-12-18T22:36:39.012Z heartbeat elapsedH=3.453 completedCycles=21
+2026-12-18T22:37:39.072Z heartbeat elapsedH=3.470 completedCycles=21
+2026-12-18T22:38:39.131Z heartbeat elapsedH=3.486 completedCycles=21
+2026-12-18T22:39:39.192Z heartbeat elapsedH=3.503 completedCycles=21
+2026-12-18T22:40:39.234Z heartbeat elapsedH=3.520 completedCycles=21
+2026-12-18T22:40:41.446Z cycle cycle-0022 start
+2026-12-18T22:40:41.448Z checkpoint cycle-0022 superstep=0 completed=[input] next=[scout]
+2026-12-18T22:40:44.210Z scout cycle-0022 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T22:40:44.211Z checkpoint cycle-0022 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T22:40:44.214Z checkpoint cycle-0022 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T22:40:44.216Z fix cycle-0022 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T22:40:44.216Z checkpoint cycle-0022 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T22:40:44.880Z gate cycle-0022 qualityGate=NONE prAllowed=false
+2026-12-18T22:40:44.887Z checkpoint cycle-0022 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T22:40:44.891Z checkpoint cycle-0022 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T22:40:44.892Z checkpoint cycle-0022 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:40:44.893Z checkpoint cycle-0022 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:40:44.893Z cycle cycle-0022 done status=succeeded
+2026-12-18T22:41:39.270Z heartbeat elapsedH=3.536 completedCycles=22
+2026-12-18T22:42:39.311Z heartbeat elapsedH=3.553 completedCycles=22
+2026-12-18T22:43:39.369Z heartbeat elapsedH=3.570 completedCycles=22
+2026-12-18T22:44:39.429Z heartbeat elapsedH=3.586 completedCycles=22
+2026-12-18T22:45:39.485Z heartbeat elapsedH=3.603 completedCycles=22
+2026-12-18T22:46:39.537Z heartbeat elapsedH=3.620 completedCycles=22
+2026-12-18T22:47:39.597Z heartbeat elapsedH=3.637 completedCycles=22
+2026-12-18T22:48:39.651Z heartbeat elapsedH=3.653 completedCycles=22
+2026-12-18T22:49:39.708Z heartbeat elapsedH=3.670 completedCycles=22
+2026-12-18T22:50:39.768Z heartbeat elapsedH=3.687 completedCycles=22
+2026-12-18T22:50:44.894Z cycle cycle-0023 start
+2026-12-18T22:50:44.896Z checkpoint cycle-0023 superstep=0 completed=[input] next=[scout]
+2026-12-18T22:50:47.394Z scout cycle-0023 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T22:50:47.395Z checkpoint cycle-0023 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T22:50:47.424Z checkpoint cycle-0023 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T22:50:47.425Z fix cycle-0023 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T22:50:47.426Z checkpoint cycle-0023 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T22:50:48.093Z gate cycle-0023 qualityGate=NONE prAllowed=false
+2026-12-18T22:50:48.095Z checkpoint cycle-0023 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T22:50:48.105Z checkpoint cycle-0023 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T22:50:48.106Z checkpoint cycle-0023 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:50:48.107Z checkpoint cycle-0023 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T22:50:48.109Z cycle cycle-0023 done status=succeeded
+2026-12-18T22:51:39.805Z heartbeat elapsedH=3.703 completedCycles=23
+2026-12-18T22:52:39.850Z heartbeat elapsedH=3.720 completedCycles=23
+2026-12-18T22:53:39.907Z heartbeat elapsedH=3.737 completedCycles=23
+2026-12-18T22:54:39.965Z heartbeat elapsedH=3.753 completedCycles=23
+2026-12-18T22:55:40.021Z heartbeat elapsedH=3.770 completedCycles=23
+2026-12-18T22:56:40.079Z heartbeat elapsedH=3.787 completedCycles=23
+2026-12-18T22:57:40.134Z heartbeat elapsedH=3.803 completedCycles=23
+2026-12-18T22:58:40.188Z heartbeat elapsedH=3.820 completedCycles=23
+2026-12-18T22:59:40.243Z heartbeat elapsedH=3.837 completedCycles=23
+2026-12-18T23:00:40.302Z heartbeat elapsedH=3.853 completedCycles=23
+2026-12-18T23:00:48.118Z cycle cycle-0024 start
+2026-12-18T23:00:48.120Z checkpoint cycle-0024 superstep=0 completed=[input] next=[scout]
+2026-12-18T23:00:50.627Z scout cycle-0024 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T23:00:50.628Z checkpoint cycle-0024 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T23:00:50.632Z checkpoint cycle-0024 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T23:00:50.633Z fix cycle-0024 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T23:00:50.634Z checkpoint cycle-0024 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T23:00:51.624Z gate cycle-0024 qualityGate=NONE prAllowed=false
+2026-12-18T23:00:51.627Z checkpoint cycle-0024 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T23:00:51.631Z checkpoint cycle-0024 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T23:00:51.633Z checkpoint cycle-0024 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:00:51.634Z checkpoint cycle-0024 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:00:51.634Z cycle cycle-0024 done status=succeeded
+2026-12-18T23:01:40.332Z heartbeat elapsedH=3.870 completedCycles=24
+2026-12-18T23:02:40.385Z heartbeat elapsedH=3.887 completedCycles=24
+2026-12-18T23:03:40.442Z heartbeat elapsedH=3.903 completedCycles=24
+2026-12-18T23:04:40.502Z heartbeat elapsedH=3.920 completedCycles=24
+2026-12-18T23:05:40.558Z heartbeat elapsedH=3.937 completedCycles=24
+2026-12-18T23:06:40.602Z heartbeat elapsedH=3.953 completedCycles=24
+2026-12-18T23:07:40.663Z heartbeat elapsedH=3.970 completedCycles=24
+2026-12-18T23:08:40.722Z heartbeat elapsedH=3.987 completedCycles=24
+2026-12-18T23:09:40.782Z heartbeat elapsedH=4.004 completedCycles=24
+2026-12-18T23:10:40.841Z heartbeat elapsedH=4.020 completedCycles=24
+2026-12-18T23:10:51.644Z cycle cycle-0025 start
+2026-12-18T23:10:51.646Z checkpoint cycle-0025 superstep=0 completed=[input] next=[scout]
+2026-12-18T23:10:54.386Z scout cycle-0025 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T23:10:54.387Z checkpoint cycle-0025 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T23:10:54.391Z checkpoint cycle-0025 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T23:10:54.392Z fix cycle-0025 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T23:10:54.392Z checkpoint cycle-0025 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T23:10:55.402Z gate cycle-0025 qualityGate=NONE prAllowed=false
+2026-12-18T23:10:55.404Z checkpoint cycle-0025 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T23:10:55.411Z checkpoint cycle-0025 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T23:10:55.414Z checkpoint cycle-0025 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:10:55.414Z checkpoint cycle-0025 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:10:55.419Z cycle cycle-0025 done status=succeeded
+2026-12-18T23:11:40.870Z heartbeat elapsedH=4.037 completedCycles=25
+2026-12-18T23:12:40.927Z heartbeat elapsedH=4.054 completedCycles=25
+2026-12-18T23:13:40.985Z heartbeat elapsedH=4.070 completedCycles=25
+2026-12-18T23:14:41.043Z heartbeat elapsedH=4.087 completedCycles=25
+2026-12-18T23:15:41.104Z heartbeat elapsedH=4.104 completedCycles=25
+2026-12-18T23:16:41.159Z heartbeat elapsedH=4.120 completedCycles=25
+2026-12-18T23:17:41.207Z heartbeat elapsedH=4.137 completedCycles=25
+2026-12-18T23:18:41.265Z heartbeat elapsedH=4.154 completedCycles=25
+2026-12-18T23:19:41.324Z heartbeat elapsedH=4.170 completedCycles=25
+2026-12-18T23:20:41.381Z heartbeat elapsedH=4.187 completedCycles=25
+2026-12-18T23:20:55.435Z cycle cycle-0026 start
+2026-12-18T23:20:55.437Z checkpoint cycle-0026 superstep=0 completed=[input] next=[scout]
+2026-12-18T23:20:58.052Z scout cycle-0026 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T23:20:58.055Z checkpoint cycle-0026 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T23:20:58.060Z checkpoint cycle-0026 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T23:20:58.061Z fix cycle-0026 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T23:20:58.061Z checkpoint cycle-0026 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T23:20:58.767Z gate cycle-0026 qualityGate=NONE prAllowed=false
+2026-12-18T23:20:58.768Z checkpoint cycle-0026 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T23:20:58.774Z checkpoint cycle-0026 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T23:20:58.775Z checkpoint cycle-0026 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:20:58.775Z checkpoint cycle-0026 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:20:58.776Z cycle cycle-0026 done status=succeeded
+2026-12-18T23:21:41.409Z heartbeat elapsedH=4.204 completedCycles=26
+2026-12-18T23:22:41.460Z heartbeat elapsedH=4.220 completedCycles=26
+2026-12-18T23:23:41.520Z heartbeat elapsedH=4.237 completedCycles=26
+2026-12-18T23:24:41.579Z heartbeat elapsedH=4.254 completedCycles=26
+2026-12-18T23:25:41.636Z heartbeat elapsedH=4.270 completedCycles=26
+2026-12-18T23:26:41.694Z heartbeat elapsedH=4.287 completedCycles=26
+2026-12-18T23:27:41.753Z heartbeat elapsedH=4.304 completedCycles=26
+2026-12-18T23:28:41.809Z heartbeat elapsedH=4.320 completedCycles=26
+2026-12-18T23:29:41.867Z heartbeat elapsedH=4.337 completedCycles=26
+2026-12-18T23:30:41.927Z heartbeat elapsedH=4.354 completedCycles=26
+2026-12-18T23:30:58.793Z cycle cycle-0027 start
+2026-12-18T23:30:58.795Z checkpoint cycle-0027 superstep=0 completed=[input] next=[scout]
+2026-12-18T23:31:01.597Z scout cycle-0027 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T23:31:01.599Z checkpoint cycle-0027 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T23:31:01.603Z checkpoint cycle-0027 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T23:31:01.604Z fix cycle-0027 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T23:31:01.604Z checkpoint cycle-0027 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T23:31:02.367Z gate cycle-0027 qualityGate=NONE prAllowed=false
+2026-12-18T23:31:02.371Z checkpoint cycle-0027 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T23:31:02.376Z checkpoint cycle-0027 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T23:31:02.377Z checkpoint cycle-0027 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:31:02.378Z checkpoint cycle-0027 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:31:02.381Z cycle cycle-0027 done status=succeeded
+2026-12-18T23:31:41.952Z heartbeat elapsedH=4.371 completedCycles=27
+2026-12-18T23:32:42.012Z heartbeat elapsedH=4.387 completedCycles=27
+2026-12-18T23:33:42.072Z heartbeat elapsedH=4.404 completedCycles=27
+2026-12-18T23:34:42.132Z heartbeat elapsedH=4.421 completedCycles=27
+2026-12-18T23:35:42.192Z heartbeat elapsedH=4.437 completedCycles=27
+2026-12-18T23:36:42.252Z heartbeat elapsedH=4.454 completedCycles=27
+2026-12-18T23:37:42.310Z heartbeat elapsedH=4.471 completedCycles=27
+2026-12-18T23:38:42.370Z heartbeat elapsedH=4.487 completedCycles=27
+2026-12-18T23:39:42.430Z heartbeat elapsedH=4.504 completedCycles=27
+2026-12-18T23:40:42.488Z heartbeat elapsedH=4.521 completedCycles=27
+2026-12-18T23:41:02.397Z cycle cycle-0028 start
+2026-12-18T23:41:02.399Z checkpoint cycle-0028 superstep=0 completed=[input] next=[scout]
+2026-12-18T23:41:05.090Z scout cycle-0028 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T23:41:05.091Z checkpoint cycle-0028 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T23:41:05.097Z checkpoint cycle-0028 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T23:41:05.097Z fix cycle-0028 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T23:41:05.098Z checkpoint cycle-0028 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T23:41:05.841Z gate cycle-0028 qualityGate=NONE prAllowed=false
+2026-12-18T23:41:05.844Z checkpoint cycle-0028 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T23:41:05.849Z checkpoint cycle-0028 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T23:41:05.850Z checkpoint cycle-0028 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:41:05.851Z checkpoint cycle-0028 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:41:05.857Z cycle cycle-0028 done status=succeeded
+2026-12-18T23:41:42.504Z heartbeat elapsedH=4.537 completedCycles=28
+2026-12-18T23:42:42.552Z heartbeat elapsedH=4.554 completedCycles=28
+2026-12-18T23:43:42.612Z heartbeat elapsedH=4.571 completedCycles=28
+2026-12-18T23:44:42.672Z heartbeat elapsedH=4.587 completedCycles=28
+2026-12-18T23:45:42.732Z heartbeat elapsedH=4.604 completedCycles=28
+2026-12-18T23:46:42.784Z heartbeat elapsedH=4.621 completedCycles=28
+2026-12-18T23:47:42.843Z heartbeat elapsedH=4.637 completedCycles=28
+2026-12-18T23:48:42.899Z heartbeat elapsedH=4.654 completedCycles=28
+2026-12-18T23:49:42.956Z heartbeat elapsedH=4.671 completedCycles=28
+2026-12-18T23:50:43.009Z heartbeat elapsedH=4.687 completedCycles=28
+2026-12-18T23:51:05.880Z cycle cycle-0029 start
+2026-12-18T23:51:05.883Z checkpoint cycle-0029 superstep=0 completed=[input] next=[scout]
+2026-12-18T23:51:08.396Z scout cycle-0029 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-18T23:51:08.397Z checkpoint cycle-0029 superstep=1 completed=[input,scout] next=[triage]
+2026-12-18T23:51:08.401Z checkpoint cycle-0029 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-18T23:51:08.401Z fix cycle-0029 tirion=no safe fixes statusDoc=unchanged
+2026-12-18T23:51:08.402Z checkpoint cycle-0029 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-18T23:51:09.082Z gate cycle-0029 qualityGate=NONE prAllowed=false
+2026-12-18T23:51:09.084Z checkpoint cycle-0029 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-18T23:51:09.099Z checkpoint cycle-0029 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-18T23:51:09.101Z checkpoint cycle-0029 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:51:09.102Z checkpoint cycle-0029 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-18T23:51:09.108Z cycle cycle-0029 done status=succeeded
+2026-12-18T23:51:43.026Z heartbeat elapsedH=4.704 completedCycles=29
+2026-12-18T23:52:43.086Z heartbeat elapsedH=4.721 completedCycles=29
+2026-12-18T23:53:43.127Z heartbeat elapsedH=4.738 completedCycles=29
+2026-12-18T23:54:43.179Z heartbeat elapsedH=4.754 completedCycles=29
+2026-12-18T23:55:43.228Z heartbeat elapsedH=4.771 completedCycles=29
+2026-12-18T23:56:43.284Z heartbeat elapsedH=4.788 completedCycles=29
+2026-12-18T23:57:43.342Z heartbeat elapsedH=4.804 completedCycles=29
+2026-12-18T23:58:43.395Z heartbeat elapsedH=4.821 completedCycles=29
+2026-12-18T23:59:43.454Z heartbeat elapsedH=4.838 completedCycles=29
+2026-12-19T00:00:43.514Z heartbeat elapsedH=4.854 completedCycles=29
+2026-12-19T00:01:09.141Z cycle cycle-0030 start
+2026-12-19T00:01:09.148Z checkpoint cycle-0030 superstep=0 completed=[input] next=[scout]
+2026-12-19T00:01:12.123Z scout cycle-0030 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T00:01:12.124Z checkpoint cycle-0030 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T00:01:12.128Z checkpoint cycle-0030 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T00:01:12.129Z fix cycle-0030 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T00:01:12.135Z checkpoint cycle-0030 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T00:01:12.843Z gate cycle-0030 qualityGate=NONE prAllowed=false
+2026-12-19T00:01:12.844Z checkpoint cycle-0030 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T00:01:12.850Z checkpoint cycle-0030 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T00:01:12.851Z checkpoint cycle-0030 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:01:12.852Z checkpoint cycle-0030 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:01:12.852Z cycle cycle-0030 done status=succeeded
+2026-12-19T00:01:43.530Z heartbeat elapsedH=4.871 completedCycles=30
+2026-12-19T00:02:43.576Z heartbeat elapsedH=4.888 completedCycles=30
+2026-12-19T00:03:43.636Z heartbeat elapsedH=4.904 completedCycles=30
+2026-12-19T00:04:43.696Z heartbeat elapsedH=4.921 completedCycles=30
+2026-12-19T00:05:43.749Z heartbeat elapsedH=4.938 completedCycles=30
+2026-12-19T00:06:43.806Z heartbeat elapsedH=4.954 completedCycles=30
+2026-12-19T00:07:43.865Z heartbeat elapsedH=4.971 completedCycles=30
+2026-12-19T00:08:43.922Z heartbeat elapsedH=4.988 completedCycles=30
+2026-12-19T00:09:43.971Z heartbeat elapsedH=5.004 completedCycles=30
+2026-12-19T00:10:44.031Z heartbeat elapsedH=5.021 completedCycles=30
+2026-12-19T00:11:12.878Z cycle cycle-0031 start
+2026-12-19T00:11:12.879Z checkpoint cycle-0031 superstep=0 completed=[input] next=[scout]
+2026-12-19T00:11:15.357Z scout cycle-0031 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T00:11:15.358Z checkpoint cycle-0031 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T00:11:15.362Z checkpoint cycle-0031 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T00:11:15.363Z fix cycle-0031 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T00:11:15.364Z checkpoint cycle-0031 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T00:11:16.013Z gate cycle-0031 qualityGate=NONE prAllowed=false
+2026-12-19T00:11:16.014Z checkpoint cycle-0031 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T00:11:16.019Z checkpoint cycle-0031 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T00:11:16.020Z checkpoint cycle-0031 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:11:16.020Z checkpoint cycle-0031 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:11:16.028Z cycle cycle-0031 done status=succeeded
+2026-12-19T00:11:44.044Z heartbeat elapsedH=5.038 completedCycles=31
+2026-12-19T00:12:44.103Z heartbeat elapsedH=5.054 completedCycles=31
+2026-12-19T00:13:44.159Z heartbeat elapsedH=5.071 completedCycles=31
+2026-12-19T00:14:44.212Z heartbeat elapsedH=5.088 completedCycles=31
+2026-12-19T00:15:44.268Z heartbeat elapsedH=5.104 completedCycles=31
+2026-12-19T00:16:44.329Z heartbeat elapsedH=5.121 completedCycles=31
+2026-12-19T00:17:44.387Z heartbeat elapsedH=5.138 completedCycles=31
+2026-12-19T00:18:44.446Z heartbeat elapsedH=5.155 completedCycles=31
+2026-12-19T00:19:44.506Z heartbeat elapsedH=5.171 completedCycles=31
+2026-12-19T00:20:44.566Z heartbeat elapsedH=5.188 completedCycles=31
+2026-12-19T00:21:16.050Z cycle cycle-0032 start
+2026-12-19T00:21:16.055Z checkpoint cycle-0032 superstep=0 completed=[input] next=[scout]
+2026-12-19T00:21:18.789Z scout cycle-0032 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T00:21:18.790Z checkpoint cycle-0032 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T00:21:18.795Z checkpoint cycle-0032 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T00:21:18.796Z fix cycle-0032 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T00:21:18.796Z checkpoint cycle-0032 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T00:21:19.799Z gate cycle-0032 qualityGate=NONE prAllowed=false
+2026-12-19T00:21:19.800Z checkpoint cycle-0032 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T00:21:19.805Z checkpoint cycle-0032 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T00:21:19.806Z checkpoint cycle-0032 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:21:19.807Z checkpoint cycle-0032 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:21:19.818Z cycle cycle-0032 done status=succeeded
+2026-12-19T00:21:44.572Z heartbeat elapsedH=5.205 completedCycles=32
+2026-12-19T00:22:44.632Z heartbeat elapsedH=5.221 completedCycles=32
+2026-12-19T00:23:44.692Z heartbeat elapsedH=5.238 completedCycles=32
+2026-12-19T00:24:44.749Z heartbeat elapsedH=5.255 completedCycles=32
+2026-12-19T00:25:44.810Z heartbeat elapsedH=5.271 completedCycles=32
+2026-12-19T00:26:44.858Z heartbeat elapsedH=5.288 completedCycles=32
+2026-12-19T00:27:44.917Z heartbeat elapsedH=5.305 completedCycles=32
+2026-12-19T00:28:44.964Z heartbeat elapsedH=5.321 completedCycles=32
+2026-12-19T00:29:45.024Z heartbeat elapsedH=5.338 completedCycles=32
+2026-12-19T00:30:45.077Z heartbeat elapsedH=5.355 completedCycles=32
+2026-12-19T00:31:19.852Z cycle cycle-0033 start
+2026-12-19T00:31:19.853Z checkpoint cycle-0033 superstep=0 completed=[input] next=[scout]
+2026-12-19T00:31:23.404Z scout cycle-0033 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T00:31:23.406Z checkpoint cycle-0033 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T00:31:23.418Z checkpoint cycle-0033 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T00:31:23.418Z fix cycle-0033 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T00:31:23.419Z checkpoint cycle-0033 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T00:31:24.055Z gate cycle-0033 qualityGate=NONE prAllowed=false
+2026-12-19T00:31:24.056Z checkpoint cycle-0033 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T00:31:24.068Z checkpoint cycle-0033 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T00:31:24.071Z checkpoint cycle-0033 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:31:24.071Z checkpoint cycle-0033 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:31:24.083Z cycle cycle-0033 done status=succeeded
+2026-12-19T00:31:45.080Z heartbeat elapsedH=5.371 completedCycles=33
+2026-12-19T00:32:45.131Z heartbeat elapsedH=5.388 completedCycles=33
+2026-12-19T00:33:45.190Z heartbeat elapsedH=5.405 completedCycles=33
+2026-12-19T00:34:45.250Z heartbeat elapsedH=5.421 completedCycles=33
+2026-12-19T00:35:45.308Z heartbeat elapsedH=5.438 completedCycles=33
+2026-12-19T00:36:45.368Z heartbeat elapsedH=5.455 completedCycles=33
+2026-12-19T00:37:45.414Z heartbeat elapsedH=5.471 completedCycles=33
+2026-12-19T00:38:45.452Z heartbeat elapsedH=5.488 completedCycles=33
+2026-12-19T00:39:45.507Z heartbeat elapsedH=5.505 completedCycles=33
+2026-12-19T00:40:45.564Z heartbeat elapsedH=5.522 completedCycles=33
+2026-12-19T00:41:24.128Z cycle cycle-0034 start
+2026-12-19T00:41:24.131Z checkpoint cycle-0034 superstep=0 completed=[input] next=[scout]
+2026-12-19T00:41:26.673Z scout cycle-0034 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T00:41:26.674Z checkpoint cycle-0034 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T00:41:26.677Z checkpoint cycle-0034 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T00:41:26.677Z fix cycle-0034 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T00:41:26.678Z checkpoint cycle-0034 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T00:41:27.674Z gate cycle-0034 qualityGate=NONE prAllowed=false
+2026-12-19T00:41:27.675Z checkpoint cycle-0034 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T00:41:27.682Z checkpoint cycle-0034 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T00:41:27.683Z checkpoint cycle-0034 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:41:27.684Z checkpoint cycle-0034 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:41:27.696Z cycle cycle-0034 done status=succeeded
+2026-12-19T00:41:45.566Z heartbeat elapsedH=5.538 completedCycles=34
+2026-12-19T00:42:45.616Z heartbeat elapsedH=5.555 completedCycles=34
+2026-12-19T00:43:45.674Z heartbeat elapsedH=5.572 completedCycles=34
+2026-12-19T00:44:45.734Z heartbeat elapsedH=5.588 completedCycles=34
+2026-12-19T00:45:45.794Z heartbeat elapsedH=5.605 completedCycles=34
+2026-12-19T00:46:45.851Z heartbeat elapsedH=5.622 completedCycles=34
+2026-12-19T00:47:45.911Z heartbeat elapsedH=5.638 completedCycles=34
+2026-12-19T00:48:45.971Z heartbeat elapsedH=5.655 completedCycles=34
+2026-12-19T00:49:46.032Z heartbeat elapsedH=5.672 completedCycles=34
+2026-12-19T00:50:46.092Z heartbeat elapsedH=5.688 completedCycles=34
+2026-12-19T00:51:27.739Z cycle cycle-0035 start
+2026-12-19T00:51:27.741Z checkpoint cycle-0035 superstep=0 completed=[input] next=[scout]
+2026-12-19T00:51:30.828Z scout cycle-0035 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T00:51:30.829Z checkpoint cycle-0035 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T00:51:30.831Z checkpoint cycle-0035 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T00:51:30.832Z fix cycle-0035 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T00:51:30.834Z checkpoint cycle-0035 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T00:51:31.511Z gate cycle-0035 qualityGate=NONE prAllowed=false
+2026-12-19T00:51:31.514Z checkpoint cycle-0035 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T00:51:31.519Z checkpoint cycle-0035 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T00:51:31.519Z checkpoint cycle-0035 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:51:31.520Z checkpoint cycle-0035 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T00:51:31.523Z cycle cycle-0035 done status=succeeded
+2026-12-19T00:51:46.092Z heartbeat elapsedH=5.705 completedCycles=35
+2026-12-19T00:52:46.152Z heartbeat elapsedH=5.722 completedCycles=35
+2026-12-19T00:53:46.211Z heartbeat elapsedH=5.738 completedCycles=35
+2026-12-19T00:54:46.268Z heartbeat elapsedH=5.755 completedCycles=35
+2026-12-19T00:55:46.327Z heartbeat elapsedH=5.772 completedCycles=35
+2026-12-19T00:56:46.388Z heartbeat elapsedH=5.788 completedCycles=35
+2026-12-19T00:57:46.447Z heartbeat elapsedH=5.805 completedCycles=35
+2026-12-19T00:58:46.504Z heartbeat elapsedH=5.822 completedCycles=35
+2026-12-19T00:59:46.562Z heartbeat elapsedH=5.838 completedCycles=35
+2026-12-19T01:00:46.621Z heartbeat elapsedH=5.855 completedCycles=35
+2026-12-19T01:01:31.569Z cycle cycle-0036 start
+2026-12-19T01:01:31.571Z checkpoint cycle-0036 superstep=0 completed=[input] next=[scout]
+2026-12-19T01:01:34.296Z scout cycle-0036 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T01:01:34.297Z checkpoint cycle-0036 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T01:01:34.303Z checkpoint cycle-0036 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T01:01:34.303Z fix cycle-0036 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T01:01:34.304Z checkpoint cycle-0036 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T01:01:35.263Z gate cycle-0036 qualityGate=NONE prAllowed=false
+2026-12-19T01:01:35.264Z checkpoint cycle-0036 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T01:01:35.268Z checkpoint cycle-0036 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T01:01:35.270Z checkpoint cycle-0036 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T01:01:35.270Z checkpoint cycle-0036 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T01:01:35.271Z cycle cycle-0036 done status=succeeded
+2026-12-19T01:01:46.621Z heartbeat elapsedH=5.872 completedCycles=36
+2026-12-19T01:02:46.666Z heartbeat elapsedH=5.888 completedCycles=36
+2026-12-19T01:03:46.721Z heartbeat elapsedH=5.905 completedCycles=36
+2026-12-19T01:04:46.781Z heartbeat elapsedH=5.922 completedCycles=36
+2026-12-19T01:05:46.842Z heartbeat elapsedH=5.939 completedCycles=36
+2026-12-19T01:06:46.892Z heartbeat elapsedH=5.955 completedCycles=36
+2026-12-19T01:07:46.948Z heartbeat elapsedH=5.972 completedCycles=36
+2026-12-19T01:08:47.005Z heartbeat elapsedH=5.989 completedCycles=36
+2026-12-19T01:09:47.062Z heartbeat elapsedH=6.005 completedCycles=36
+2026-12-19T01:10:47.117Z heartbeat elapsedH=6.022 completedCycles=36
+2026-12-19T01:11:35.312Z cycle cycle-0037 start
+2026-12-19T01:11:35.314Z checkpoint cycle-0037 superstep=0 completed=[input] next=[scout]
+2026-12-19T01:11:37.873Z scout cycle-0037 repos=TPGoFighting/night-crew:ERR TPGoFighting/context-triage:ERR sonarGate=NONE sonarIssues=0 0 safe fix(es) for Tirion, 2 item(s) need a human, 0 watch item(s).
+2026-12-19T01:11:37.874Z checkpoint cycle-0037 superstep=1 completed=[input,scout] next=[triage]
+2026-12-19T01:11:37.877Z checkpoint cycle-0037 superstep=2 completed=[input,scout,triage] next=[fix]
+2026-12-19T01:11:37.877Z fix cycle-0037 tirion=no safe fixes statusDoc=unchanged
+2026-12-19T01:11:37.878Z checkpoint cycle-0037 superstep=3 completed=[input,scout,triage,fix] next=[gate]
+2026-12-19T01:11:38.519Z gate cycle-0037 qualityGate=NONE prAllowed=false
+2026-12-19T01:11:38.521Z checkpoint cycle-0037 superstep=4 completed=[input,scout,triage,fix,gate] next=[report]
+2026-12-19T01:11:38.525Z checkpoint cycle-0037 superstep=5 completed=[input,scout,triage,fix,gate,report] next=[final]
+2026-12-19T01:11:38.526Z checkpoint cycle-0037 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T01:11:38.527Z checkpoint cycle-0037 superstep=6 completed=[input,scout,triage,fix,gate,report,final] next=[]
+2026-12-19T01:11:38.528Z cycle cycle-0037 done status=succeeded
+2026-12-19T01:11:47.121Z heartbeat elapsedH=6.039 completedCycles=37
+2026-12-19T01:12:47.160Z heartbeat elapsedH=6.055 completedCycles=37
+2026-12-19T01:13:47.215Z heartbeat elapsedH=6.072 completedCycles=37
+2026-12-19T01:14:47.271Z heartbeat elapsedH=6.089 completedCycles=37
+2026-12-19T01:15:47.327Z heartbeat elapsedH=6.105 completedCycles=37
+2026-12-19T01:16:47.374Z heartbeat elapsedH=6.122 completedCycles=37
+2026-12-19T01:17:47.433Z heartbeat elapsedH=6.139 completedCycles=37
+2026-12-19T01:18:47.490Z heartbeat elapsedH=6.155 completedCycles=37
+2026-12-19T01:19:28.136Z night-crew finish (duration-complete) completedCycles=37
